@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "1.7.11",
-  "commit": "42d6f99019a36e387d15344bc37be0e7e2bd7f9c",
+  "version": "1.7.12",
+  "commit": "1eb7b2a8ddfcb2ab688fac38967b99eba1fa2585",
   "taskHead": null,
   "eventSha": null,
   "dirty": false,
   "channel": "public",
   "workflow": null,
-  "builtAt": "2026-12-01T03:03:42.134Z",
+  "builtAt": "2026-12-01T20:49:53.180Z",
   "product": "AmberE"
 }
