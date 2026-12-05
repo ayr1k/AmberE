@@ -3,7 +3,7 @@
 <p align="center"><strong>离线与第三方身份，独立的冒险空间。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ayr1k/AmberE/releases/tag/v1.7.12"><img src="https://img.shields.io/badge/release-1.7.12-e9b53d?style=flat-square" alt="Release" /></a>
+  <a href="https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux"><img src="https://img.shields.io/badge/release-1.8.1-e9b53d?style=flat-square" alt="Release" /></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-MPL--2.0-527b68?style=flat-square" alt="License" /></a>
   <a href="https://github.com/ayr1k/AmberE/actions/workflows/windows.yml"><img src="https://github.com/ayr1k/AmberE/actions/workflows/windows.yml/badge.svg" alt="Build" /></a>
   <a href="https://amber.ayuki-ayr1k.com/"><img src="https://img.shields.io/badge/website-AMBER-527b68?style=flat-square" alt="Website" /></a>
@@ -23,19 +23,19 @@
   </tr>
 </table>
 
-截图来自公开的 AMBER 1.2.1 主题展示，使用演示数据；主题同样适用于 AmberE。点击可查看大图，当前功能与平台范围以 1.7.12 说明为准。
+截图来自公开的 AMBER 1.2.1 主题展示，使用演示数据；主题同样适用于 AmberE。点击可查看大图，当前功能与平台范围以 1.8.1 说明为准。
 
 ## 项目简介
 
 AmberE 是面向 Minecraft Java 版的独立发行项目，提供离线和第三方账号。基于 AMBER 共用代码维护，采用 MPL-2.0，并使用独立应用身份、数据目录和更新仓库。不提供微软登录，不内置微软应用 Client ID。
 
-## 1.7.12
+## 1.8.1 Windows 与 Linux
 
 社区 SDK 1.1 增加插件设置、图表、可筛选表格和游玩统计示例。本版启动器也为后续的 AmberLink 配套程序做好宿主适配。
 
-Windows/macOS/Linux/FreeBSD 均提供 1.7.12；macOS/Linux 待对应真机验收，FreeBSD 仅实验性服务端/工具。
+1.8.1 的常规支持平台为 Windows x64 和 Debian／Ubuntu x64。macOS 有限支持和 FreeBSD 服务端／工具历史实验包可下载 1.7.12。
 
-提供 Windows x64 正式安装包及其他平台下载。[下载安装包、源码和校验文件](https://github.com/ayr1k/AmberE/releases/tag/v1.7.12)。支持实例管理、内容推荐、模组更新、备份与异常恢复。
+[下载安装包、源码和校验文件](https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux)。旧版用户请在 Windows 运行 AmberE 安装程序，或在 Linux 使用软件包管理器安装 AmberE DEB。
 
 - 离线身份与 HTTPS 第三方认证，保存的凭据由系统密钥库保护。
 - 独立游戏实例、Java 与加载器安装、模组搜索、依赖选择、更新和批量管理。
@@ -51,7 +51,7 @@ Windows/macOS/Linux/FreeBSD 均提供 1.7.12；macOS/Linux 待对应真机验收
 
 ## 平台下载与验证范围
 
-Windows x64：EXE；macOS Intel / Apple Silicon：独立 ZIP；Linux x64：DEB。macOS 尚未实机测试，Linux 尚需完整桌面/密钥库及游戏测试。FreeBSD amd64 仅为服务端与工具实验包。全部包未签名，macOS 未公证。查看[安装步骤与已知限制](../../prototype/PLATFORMS-1.3.5.md)及 [多平台下载页](https://amber.ayuki-ayr1k.com/#/download?product=ambere)。
+1.8.1 的常规支持平台为 Windows x64 和 Debian／Ubuntu x64。macOS 有限支持和 FreeBSD 服务端／工具历史实验包可下载 1.7.12。 安装包未签名。查看[安装步骤与已知限制](../../prototype/PLATFORMS-1.3.5.md)和[分平台下载页](https://amber.ayuki-ayr1k.com/#/download?product=ambere)。
 
 ## 文档
 

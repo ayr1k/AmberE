@@ -1,3 +1,9 @@
+# Current AmberE downloads / 当前 AmberE 下载
+
+Windows x64 and Debian/Ubuntu x64 packages are distributed on the [download page](https://ayr1k.github.io/#/download?product=ambere). Install the package for your edition once to move from older releases. The 1.7.12 archives contain the limited macOS packages and the FreeBSD experiment. Historical setup notes follow.
+
+[下载页](https://ayr1k.github.io/#/download?product=ambere) 提供 Windows x64 安装程序与 Debian／Ubuntu x64 DEB。旧版用户请安装一次该版别的安装包。macOS 有限支持与 FreeBSD 历史实验包可在 1.7.12 获取。下文为历史安装记录。
+
 # 1.4.1 local packages / 本地测试包
 
 Both editions now produce matching 1.4.1 artifacts through `pnpm package:all`. The user authorized 1.4.1 publication after Windows acceptance. Windows automated tests pass; macOS/Linux need target-machine acceptance. FreeBSD remains experimental server/tools-only. The historical 1.3.5 verification below describes earlier runtime checks, not 1.4.1 native acceptance. Signing remains deferred.

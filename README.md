@@ -3,7 +3,7 @@
 <p align="center"><strong>Offline and third-party identities. Your own adventure.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ayr1k/AmberE/releases/tag/v1.7.12"><img src="https://img.shields.io/badge/release-1.7.12-e9b53d?style=flat-square" alt="Release" /></a>
+  <a href="https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux"><img src="https://img.shields.io/badge/release-1.8.1-e9b53d?style=flat-square" alt="Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MPL--2.0-527b68?style=flat-square" alt="License" /></a>
   <a href="https://github.com/ayr1k/AmberE/actions/workflows/windows.yml"><img src="https://github.com/ayr1k/AmberE/actions/workflows/windows.yml/badge.svg" alt="Build" /></a>
   <a href="https://amber.ayuki-ayr1k.com/"><img src="https://img.shields.io/badge/website-AMBER-527b68?style=flat-square" alt="Website" /></a>
@@ -23,19 +23,19 @@ An independent Minecraft: Java Edition launcher bringing instances, content, the
   </tr>
 </table>
 
-Public AMBER 1.2.1 theme previews using demonstration data; these themes also work with AmberE. Click to enlarge. See the 1.7.12 notes below for current features and platform availability.
+Public AMBER 1.2.1 theme previews using demonstration data; these themes also work with AmberE. Click to enlarge. See the 1.8.1 notes below for current features and platform availability.
 
 ## Overview
 
 AmberE is an independent distribution for Minecraft: Java Edition, providing offline and third-party accounts. It is maintained from the shared AMBER codebase under MPL-2.0, with its own application identity, data directory and update repository. It does not offer Microsoft sign-in or include a Microsoft application Client ID.
 
-## 1.7.12
+## 1.8.1 for Windows and Linux
 
 Community SDK 1.1 adds plugin settings, charts, filterable tables and a playtime example. This launcher release also prepares host compatibility for the upcoming AmberLink companion.
 
-Windows/macOS/Linux/FreeBSD packages share version 1.7.12. Native macOS/Linux acceptance is pending; FreeBSD is experimental server/tools-only.
+Windows x64 Setup and Debian/Ubuntu x64 DEB are the supported packages for 1.8.1. Version 1.7.12 provides the limited macOS downloads and the FreeBSD server/tools experiment.
 
-Windows x64 release with additional platform downloads. [Download the installer, source and checksums](https://github.com/ayr1k/AmberE/releases/tag/v1.7.12). Includes instance management, content recommendations, mod updates, backups and recovery.
+[Download the installer, source and checksums](https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux). To upgrade from an older release, run the AmberE Setup on Windows or install the AmberE DEB using your package manager on Linux.
 
 - Offline identities and HTTPS third-party authentication, with system credential protection for saved credentials.
 - Isolated game instances; Java and loader installation; mod search, dependencies, updates and bulk management.
@@ -51,7 +51,7 @@ Offline and third-party identities do not grant Minecraft ownership or official 
 
 ## Platforms and verification
 
-Windows x64: EXE; macOS Intel / Apple Silicon: separate ZIPs; Linux x64: DEB. macOS needs device testing; Linux needs full desktop/keyring and gameplay testing. FreeBSD amd64 is an experimental server/tools bundle only. Packages are unsigned and macOS is not notarized. See [setup and limitations](prototype/PLATFORMS-1.3.5.md) and the [platform downloads](https://amber.ayuki-ayr1k.com/#/download?product=ambere).
+Windows x64 Setup and Debian/Ubuntu x64 DEB are the supported packages for 1.8.1. Version 1.7.12 provides the limited macOS downloads and the FreeBSD server/tools experiment. Packages are unsigned. See [setup and limitations](prototype/PLATFORMS-1.3.5.md) and the [platform downloads](https://amber.ayuki-ayr1k.com/#/download?product=ambere).
 
 ## Documentation
 
