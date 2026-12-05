@@ -1,5 +1,27 @@
 # AMBER / AmberE Community SDK 1 · 社区插件开发规范
 
+AMBER / AmberE 社区插件 SDK 2.0 候选参考
+manifest.sdk 使用 {"min":2,"max":2}。旧插件继续使用 SDK 1.0/1.1 的接口、私有存储和原有授权。
+扩展点 home、navigation 分别在启动页和导航显示已启用插件的命令。用 amber.commands.register(extensionId, handler) 注册。content 将插件目录接入内容下载页。
+content.provide → amber.content.publish(extensionId,[{projectId,title}])。支持 Modrinth 项目 ID 和 cf-数字 的 CurseForge 项目。由用户选择版本、预览依赖并确认安装，任务归入现有任务中心。
+tasks.create → await amber.background.start(title) 返回本插件的任务 ID。update(id,percent) 的进度为 0–100 的整数；完成时调用 finish(id)。监听 amber.on('tasks.cancelled',({id})=>...) 停止本地工作。每个运行中的插件最多四项。
+plugins.message → amber.plugins.send(targetPluginId,body)。接收方也须授权并已运行，通过 amber.on('plugins.message',({from,body})=>...) 接收。发送者身份由宿主提供。消息最多 8192 字节。
+assets.read → amber.assets.read(offset,length) 返回离线 bulk.bin 的 Base64 数据，每次最多 24576 字节。作者可将大型数据随包发行。
+使用 amber.has 检查权限，处理拒绝和撤权异常。使用 amber.storage.get/set 读写本插件数据。安全启动沿用 --no-plugins。
+离线开发：从 SDK 文件夹复制 examples/community-catalog 或 examples/anvil-order，在开发者模式中载入源码并手动重载。node package.mjs pack 源码目录 输出.amberplugin；node package.mjs check 输出.amberplugin。导入后启用并授权。
+离线容量样例：复制 examples/offline-atlas，运行 node generate-atlas.mjs 副本路径 生成 64 MiB 的 bulk.bin，再执行 pack 和 check。插件按页读取资源。
+
+AMBER / AmberE community SDK 2.0 candidate reference
+Declare manifest.sdk as {"min":2,"max":2}. Existing 1.0/1.1 plugins keep their original API, private storage and grants.
+Use home and navigation to mount commands on the launch page and primary navigation. Register each with amber.commands.register(extensionId, handler). A content extension supplies a catalogue in Downloads.
+content.provide → amber.content.publish(extensionId,[{projectId,title}]). Use a Modrinth project ID or cf- followed by a numeric CurseForge ID. The user selects a compatible version, reviews dependencies and confirms installation through the usual task centre.
+tasks.create → await amber.background.start(title) returns an owned task ID. Call update(id,percent) with an integer from 0 to 100 and finish(id) on completion. Listen to amber.on('tasks.cancelled',({id})=>...) to stop work. Limit four active tasks per plugin.
+plugins.message → amber.plugins.send(targetPluginId,body). Both peers must be running and grant messaging. Receive amber.on('plugins.message',({from,body})=>...). The host verifies sender identity. Limit 8192 bytes.
+assets.read → amber.assets.read(offset,length) reads up to 24576 bytes of the bundled bulk.bin as Base64. Check amber.has before using optional capabilities, handle revocation errors, and use amber.storage.get/set for private data. Start the launcher with --no-plugins for safe mode.
+Copy examples/community-catalog or examples/anvil-order and load the folder in Developer mode. Reload after editing. Run node package.mjs pack SOURCE OUTPUT.amberplugin and node package.mjs check OUTPUT.amberplugin. Import, enable and grant access.
+For the offline atlas copy examples/offline-atlas and run node generate-atlas.mjs COPY to create a 64 MiB bulk.bin before packing. The plugin reads one page at a time.
+
+
 Build a standalone plugin in its own folder or repository. Deliver the complete source and an installable .amberplugin. Community extensions are an additional distribution path. Each launcher edition keeps separate installations, permissions, and data.
 
 请在独立文件夹或仓库开发，交付完整源码和可安装的 .amberplugin。社区作者可自行选择发布渠道。AMBER 与 AmberE 分别管理插件及授权。SDK 1 支持两版的默认受管实例库。
@@ -70,3 +92,13 @@ Use chart nodes with kind line/bar and points [{label,value}]; null breaks the l
 SDK 1 (launcher 1.7.11) introduces the four extension points, isolated ECMAScript, presentation trees, the grants above and manual package replacement. Declare a closed SDK range. Check amber.version and amber.has before optional features. Breaking API changes require a new SDK major.
 
 SDK 1 于 1.7.11 引入上述扩展点、事件和授权。通过 sdk.min/max、amber.version 和 amber.has 检查兼容性。单插件 QuickJS 堆 16 MiB，入口 500 ms、每个回调 250 ms，渲染树最多 800 节点、深度 24；单条消息 64 KiB。超出执行预算终止当前插件。安装包最大 4 MiB、最多 64 个文件。无远程入口或自动热更新。
+
+## Independent offline content
+
+Declare a content extension and the content.catalogue permission. After the user grants it, call amber.content.publishCatalogue(extensionId, projects) on activation and when permissions change. The existing content.provide method publishes links to storefront projects. The catalogue method publishes its own projects and versions.
+
+See examples/independent-library. From the kit directory, run node package.mjs pack examples/independent-library /path/to/independent-library.amberplugin. Each version declares supported game versions and loaders, file name, size, SHA-256 and a .txt asset containing standard base64 for its JAR or ZIP. Files are limited to 512 KiB each and the normal plugin package limits apply. Include assets you have permission to distribute. The provider requires no network domains.
+
+Enable the plugin, grant its catalogue permission, and open Plugin catalogues on a managed instance's Content page. Find the project, choose a compatible version, and review the installation plan. The host checks the declared compatibility, file size and SHA-256 and rechecks the publisher's current permission. Installation runs through the existing tasks and content transaction. The interface supports mods, resource packs and shaders. A resource pack can then be selected in Minecraft.
+
+The offline atlas reads its bulk asset in bounded chunks. Grant assets.read and tasks.create, then open the atlas and choose Index atlas sections. Use Cancel under Plugin tasks in Task Center. The sample calls background.wait(id, ms) between batches to respect the host request budget and keeps the previous completed index if cancelled. A package that fails validation leaves the installed version available.
