@@ -1,3 +1,13 @@
+## 1.8.1（Windows x64 与 Linux x64）
+
+- [1.8.1 发行页](https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux)提供 Windows x64 Setup 和 Debian／Ubuntu x64 DEB。旧版首次升级需手动安装同版别安装包，1.8.1 起可在「关于」检查后续兼容更新。macOS 有限支持与 FreeBSD 历史实验包可从 1.7.12 获取。
+- 精简安装包，减少启动和下载流程中的额外工作。
+- 内容下载列表在较小窗口中显示更多条目，结果在列表内滚动。
+
+## 1.8.0（Windows x64）
+
+- [Windows 发行版](https://github.com/ayr1k/AmberE/releases/tag/v1.8.0-windows)加入 CurseForge 直连安装和社区 SDK 2.0，支持从「设置 → AmberLink」安装 Windows 配套程序。
+
 ## 1.7.12
 
 - 社区 SDK 1.1 增加由宿主管理的插件设置、图表、可筛选表格、游玩时长汇总及模组安装成功通知。作者工具包保留旧样例并新增游玩统计示例。SDK 1.0 插件升级后保留命令、授权与存储。

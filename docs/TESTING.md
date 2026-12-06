@@ -3,3 +3,9 @@
 [简体中文](zh-CN/TESTING.md)
 
 See [release validation](../prototype/RELEASE-ACCEPTANCE.md). Run `pnpm test`, `pnpm build`, `pnpm test:sites`, `pnpm release:check` and `pnpm desktop:smoke` in this repository. Microsoft tests are shared-core mock regression coverage; AmberE exposes no Microsoft sign-in. Live third-party providers require separate acceptance.
+
+## 1.8.1 release verification
+
+The two editions passed native Windows x64 and Ubuntu 24.04 x64 acceptance in the same protected run. With AMBER services unavailable and no user-supplied key, each installed launcher searched CurseForge, installed the official AppleSkin file for NeoForge 1.21.1, verified it and retained the enabled state after restart. Ubuntu also passed fresh install, startup and system keyring checks, plus preservation of test data during an upgrade. The upgrade fixture repackaged the verified 1.7.12 program and package metadata for dpkg. The release did not exercise every distribution, game version or account setup.
+
+[Protected build and acceptance](https://github.com/ayr1k/amber-launcher/actions/runs/47609065261)

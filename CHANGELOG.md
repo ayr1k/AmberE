@@ -1,3 +1,13 @@
+## 1.8.1 (Windows x64 and Linux x64)
+
+- [Version 1.8.1](https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux) provides a Windows x64 Setup and a Debian/Ubuntu x64 DEB. Install the matching package once when moving from an older release. Starting with 1.8.1, check About for subsequent compatible updates. Limited macOS support and archived FreeBSD packages are available from 1.7.12.
+- Reduce package size and improve startup and download handling.
+- Fit more projects in smaller Content Download windows, with scrolling confined to the results list.
+
+## 1.8.0 (Windows x64)
+
+- The [Windows release](https://github.com/ayr1k/AmberE/releases/tag/v1.8.0-windows) added direct CurseForge installation and SDK 2.0. It also added the Windows companion installer under Settings → AmberLink.
+
 ## 1.7.12
 
 - Community SDK 1.1 adds host-managed settings, charts, filterable tables, playtime summaries and notifications for successful mod installations. The bundled author kit includes a playtime example alongside the existing examples. SDK 1.0 plugins retain their commands, grants and storage on upgrade.

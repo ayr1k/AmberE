@@ -1,3 +1,16 @@
+# Current AmberE downloads / 当前 AmberE 下载
+
+| Platform | Support | Download |
+| --- | --- | --- |
+| Windows x64 | Regular releases | [1.8.1 Setup](https://github.com/ayr1k/AmberE/releases/download/v1.8.1-windows-linux/AmberE-1.8.1-Setup-x64.exe) |
+| Linux x64 | Regular releases | [1.8.1 Debian / Ubuntu DEB](https://github.com/ayr1k/AmberE/releases/download/v1.8.1-windows-linux/AmberE-1.8.1-linux-x64.deb) |
+| macOS | Limited support | [1.7.12 Intel ZIP](https://github.com/ayr1k/AmberE/releases/download/v1.7.12/AmberE-1.7.12-mac-x64.zip) · [1.7.12 Apple Silicon ZIP](https://github.com/ayr1k/AmberE/releases/download/v1.7.12/AmberE-1.7.12-mac-arm64.zip) |
+| FreeBSD amd64 | Archived experiment (servers and tools) | [1.7.12 TAR.GZ](https://github.com/ayr1k/AmberE/releases/download/v1.7.12/AmberE-1.7.12-freebsd-x64-experimental.tar.gz) |
+
+To move from an older version to 1.8.1, install the package for your edition and platform once. Older launchers skip the Windows/Linux release tag. Starting with 1.8.1, use **About → Check for updates** for subsequent compatible releases. Windows opens Setup after verification and confirmation. Linux opens the verified DEB with the system package manager.
+
+从旧版升级到 1.8.1 时，请手动安装一次对应版别和平台的安装包。旧版更新器会跳过本次 Windows／Linux 限定标签。安装 1.8.1 后，后续兼容版本可在**关于 → 检查更新**中下载并校验。确认后，Windows 打开 Setup，Linux 将 DEB 交给系统软件包管理器。
+
 # 1.4.1 local packages / 本地测试包
 
 Both editions now produce matching 1.4.1 artifacts through `pnpm package:all`. The user authorized 1.4.1 publication after Windows acceptance. Windows automated tests pass; macOS/Linux need target-machine acceptance. FreeBSD remains experimental server/tools-only. The historical 1.3.5 verification below describes earlier runtime checks, not 1.4.1 native acceptance. Signing remains deferred.
