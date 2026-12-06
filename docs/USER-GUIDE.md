@@ -2,11 +2,13 @@
 
 [简体中文](zh-CN/USER-GUIDE.md)
 
+**Get the launcher.** [Version 1.8.1](https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux) provides a Windows x64 Setup and a Debian/Ubuntu x64 DEB. Limited macOS support and archived FreeBSD packages are available from [1.7.12](https://github.com/ayr1k/AmberE/releases/tag/v1.7.12). Use the [platform download page](https://amber.ayuki-ayr1k.com/#/download?product=ambere) for installers and Hong Kong mirrors.
+
 **First run:** choose a language and game-data location, then create an offline identity or add a third-party account later. AmberE does not offer Microsoft sign-in. Offline identities do not grant game ownership. Updates come only from ayr1k/AmberE.
 
 **Install:** select Create, choose a Minecraft version, then compatible loader components and an instance name. Disabled choices explain incompatibility. AmberE prepares Java and verifies downloads. Keep the task center open if an installation fails; retry reuses verified files. Interrupted complete installation plans can be continued after restart.
 
-**Content:** select the target instance before browsing Modrinth. Search, categories and sort preserve game/loader compatibility. Required dependencies start checked but may be deselected with a warning; optional dependencies start unchecked. Review the change preview before confirming. Shaders need a compatible shader loader. Third-party metadata cannot guarantee all runtime combinations.
+**Content:** select the target instance before browsing Modrinth. Search, categories and sort preserve game/loader compatibility. Required dependencies start checked but may be deselected with a warning; optional dependencies start unchecked. Review the change preview before confirming. Shaders need a compatible shader loader. Third-party metadata cannot guarantee all runtime combinations. Windows and Linux 1.8.1 connect to official CurseForge services for search, details and installation. The launcher respects authors' distribution choices and verifies downloadable files before installing them.
 
 **Manage:** filter installed content, toggle or remove selected items in batches, import local JAR/LiteMod files and check compatible updates. Version locks prevent accidental replacement. Content history can restore applicable operations while preserving external file changes. This legacy content history does not restore worlds or configuration; the instance workspace separately records supported configuration changes.
 
@@ -16,7 +18,7 @@
 
 **Language and appearance:** Settings provides instant language switching, language-pack import, themes, rounded controls, local backgrounds, opacity, layout and reduced-motion support. User/project names remain unchanged. Search settings by localized keywords.
 
-**Updates:** About checks the official GitHub release feed. AmberE verifies the installer before offering a confirmed handoff. Close games and tasks first. No automatic background installation is performed.
+**Updates.** To move from an older version to 1.8.1, install the package for your edition and platform once. Older launchers skip the Windows/Linux release tag. Starting with 1.8.1, use **About → Check for updates** for subsequent compatible releases. Windows opens Setup after verification and confirmation. Linux opens the verified DEB with the system package manager. Close games and active tasks before upgrading. [Update sources](UPDATE-SOURCES-1.7.5.md).
 
 ## Window appearance and privacy tools
 
