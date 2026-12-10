@@ -1,3 +1,7 @@
+# 1.8.2 验证
+
+[PR #50](https://github.com/ayr1k/amber-launcher/pull/50) 在 Windows 验证了真实文件锁解除后的写入恢复，并用回归测试覆盖持续写入失败时的启动状态与原配置保留。该测试使用隔离实例数据与测试子进程。[发行页](https://github.com/ayr1k/AmberE/releases/tag/v1.8.2-windows-linux)链接到正式安装包的受保护验收。
+
 # 测试
 
 [English](../TESTING.md)

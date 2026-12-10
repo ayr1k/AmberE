@@ -1,3 +1,7 @@
+# 1.8.2 verification
+
+[PR #50](https://github.com/ayr1k/amber-launcher/pull/50) verified recovery after a native Windows file lock was released. A launch regression using isolated instance data and a test child process also verified that a persistent write denial preserves the configuration and successful launch result. The [release page](https://github.com/ayr1k/AmberE/releases/tag/v1.8.2-windows-linux) links to protected acceptance for the published installers.
+
 # Testing
 
 [简体中文](zh-CN/TESTING.md)
