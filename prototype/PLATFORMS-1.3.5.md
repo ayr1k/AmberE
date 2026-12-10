@@ -1,8 +1,15 @@
 # Current AmberE downloads / 当前 AmberE 下载
 
-Windows x64 and Debian/Ubuntu x64 packages are distributed on the [download page](https://ayr1k.github.io/#/download?product=ambere). Install the package for your edition once to move from older releases. The 1.7.12 archives contain the limited macOS packages and the FreeBSD experiment. Historical setup notes follow.
+| Platform | Support | Download |
+| --- | --- | --- |
+| Windows x64 | Regular releases | [1.8.2 Setup](https://github.com/ayr1k/AmberE/releases/download/v1.8.2-windows-linux/AmberE-1.8.2-Setup-x64.exe) |
+| Linux x64 | Regular releases | [1.8.2 Debian / Ubuntu DEB](https://github.com/ayr1k/AmberE/releases/download/v1.8.2-windows-linux/AmberE-1.8.2-linux-x64.deb) |
+| macOS | Limited support | [1.7.12 Intel ZIP](https://github.com/ayr1k/AmberE/releases/download/v1.7.12/AmberE-1.7.12-mac-x64.zip) · [1.7.12 Apple Silicon ZIP](https://github.com/ayr1k/AmberE/releases/download/v1.7.12/AmberE-1.7.12-mac-arm64.zip) |
+| FreeBSD amd64 | Archived experiment (servers and tools) | [1.7.12 TAR.GZ](https://github.com/ayr1k/AmberE/releases/download/v1.7.12/AmberE-1.7.12-freebsd-x64-experimental.tar.gz) |
 
-[下载页](https://ayr1k.github.io/#/download?product=ambere) 提供 Windows x64 安装程序与 Debian／Ubuntu x64 DEB。旧版用户请安装一次该版别的安装包。macOS 有限支持与 FreeBSD 历史实验包可在 1.7.12 获取。下文为历史安装记录。
+On Windows and Linux, use **About → Check for updates** in 1.8.1 to get 1.8.2. After verification and confirmation, Windows opens Setup and Linux opens the DEB with the system package manager. If your current version is older than 1.8.1, install the matching 1.8.2 package manually once.
+
+Windows 和 Linux 用户可从 1.8.1 的**关于 → 检查更新**升级到 1.8.2。校验并确认后，Windows 打开 Setup，Linux 将 DEB 交给系统软件包管理器。如果当前版本早于 1.8.1，请手动安装一次对应版别和平台的 1.8.2 安装包。
 
 # 1.4.1 local packages / 本地测试包
 

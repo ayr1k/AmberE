@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "product": "AmberE",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "upstreamRepository": "ayr1k/amber-launcher",
-  "upstreamCommit": "55a6112d9207a373066aaa281c52efe8750bc1d4",
-  "upstreamTree": "eec7c13752d8c96d22fdf4352ffd8a627942c2dd"
+  "upstreamCommit": "1d5e78b0b0a1e11988a32910ed765b3b085373d9",
+  "upstreamTree": "39374d1c938f2e18ce9fc9672760d3315f72f2bf"
 }

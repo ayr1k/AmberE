@@ -1,8 +1,17 @@
+## 1.8.2（Windows x64 与 Linux x64）
+
+- Windows 上，实例文件暂时被占用时，启动器会重试保存上次启动时间。如果仍无法保存，会保留现有实例配置，并正确显示游戏已启动。
+- Windows 和 Linux 可从 1.8.1 的「关于 → 检查更新」升级，也可使用[发行页](https://github.com/ayr1k/AmberE/releases/tag/v1.8.2-windows-linux)上的同版别安装包。
+
 ## 1.8.1（Windows x64 与 Linux x64）
 
-- 恢复 Windows x64 安装包和 Debian／Ubuntu x64 DEB 的常规发布。旧版用户请安装一次同版别安装包。macOS 有限支持与 FreeBSD 历史实验包可继续下载 1.7.12。
-- 精简安装包内冗余文件，将部分工作移出启动流程，并优化内部下载。
-- 内容下载在小窗口内显示更多条目。只有结果列表滚动，翻页按钮保持可见。
+- [1.8.1 发行页](https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux)提供 Windows x64 Setup 和 Debian／Ubuntu x64 DEB。旧版首次升级需手动安装同版别安装包，1.8.1 起可在「关于」检查后续兼容更新。macOS 有限支持与 FreeBSD 历史实验包可从 1.7.12 获取。
+- 精简安装包，减少启动和下载流程中的额外工作。
+- 内容下载列表在较小窗口中显示更多条目，结果在列表内滚动。
+
+## 1.8.0（Windows x64）
+
+- [Windows 发行版](https://github.com/ayr1k/AmberE/releases/tag/v1.8.0-windows)加入 CurseForge 直连安装和社区 SDK 2.0，支持从「设置 → AmberLink」安装 Windows 配套程序。
 
 ## 1.7.12
 

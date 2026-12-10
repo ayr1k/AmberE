@@ -1,8 +1,17 @@
+## 1.8.2 (Windows x64 and Linux x64)
+
+- On Windows, saving the last-launch time now retries if the instance file is temporarily busy. If the time still cannot be saved, the launcher preserves the existing instance settings and reports the successful game launch.
+- Update from 1.8.1 through About → Check for updates on Windows and Linux, or use the matching installer from the [release page](https://github.com/ayr1k/AmberE/releases/tag/v1.8.2-windows-linux).
+
 ## 1.8.1 (Windows x64 and Linux x64)
 
-- Regular releases cover Windows x64 Setup and a Debian/Ubuntu x64 DEB. Install the package for your edition once to migrate from an older release. Version 1.7.12 remains the download for limited macOS support and the archived FreeBSD experiment.
-- Remove redundant installer files, defer work outside the startup path, and improve download handling.
-- Fit more projects in smaller Content Download windows. The results scroll within the list and pagination remains visible.
+- [Version 1.8.1](https://github.com/ayr1k/AmberE/releases/tag/v1.8.1-windows-linux) provides a Windows x64 Setup and a Debian/Ubuntu x64 DEB. Install the matching package once when moving from an older release. Starting with 1.8.1, check About for subsequent compatible updates. Limited macOS support and archived FreeBSD packages are available from 1.7.12.
+- Reduce package size and improve startup and download handling.
+- Fit more projects in smaller Content Download windows, with scrolling confined to the results list.
+
+## 1.8.0 (Windows x64)
+
+- The [Windows release](https://github.com/ayr1k/AmberE/releases/tag/v1.8.0-windows) added direct CurseForge installation and SDK 2.0. It also added the Windows companion installer under Settings → AmberLink.
 
 ## 1.7.12
 
